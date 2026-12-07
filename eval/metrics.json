@@ -1,20 +1,20 @@
 {
   "per_horizon": {
     "1": {
-      "n": 1816,
+      "n": 1825,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3253,
-      "mae_persistence": 0.3429,
+      "mae_model": 0.3251,
+      "mae_persistence": 0.3418,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.3429,
+      "mae_best_baseline": 0.3418,
       "beats_baseline": true
     },
     "2": {
       "n": 1169,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3739,
+      "mae_model": 0.374,
       "mae_persistence": 0.615,
       "best_baseline": "persistence",
       "mae_best_baseline": 0.615,
@@ -24,7 +24,7 @@
       "n": 1132,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3758,
+      "mae_model": 0.3759,
       "mae_persistence": 0.8172,
       "best_baseline": "persistence",
       "mae_best_baseline": 0.8172,
@@ -34,7 +34,7 @@
       "n": 1106,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3924,
+      "mae_model": 0.3922,
       "mae_persistence": 0.9881,
       "best_baseline": "persistence",
       "mae_best_baseline": 0.9881,
@@ -44,44 +44,44 @@
       "n": 1062,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3757,
+      "mae_model": 0.3759,
       "mae_persistence": 1.1528,
       "best_baseline": "persistence",
       "mae_best_baseline": 1.1528,
       "beats_baseline": true
     },
     "6": {
-      "n": 1053,
+      "n": 1062,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3981,
-      "mae_persistence": 1.2921,
+      "mae_model": 0.3985,
+      "mae_persistence": 1.2874,
       "best_baseline": "persistence",
-      "mae_best_baseline": 1.2921,
+      "mae_best_baseline": 1.2874,
       "beats_baseline": true
     },
     "7": {
-      "n": 1071,
+      "n": 1089,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.4191,
-      "mae_persistence": 1.3851,
+      "mae_model": 0.4192,
+      "mae_persistence": 1.3746,
       "best_baseline": "persistence",
-      "mae_best_baseline": 1.3851,
+      "mae_best_baseline": 1.3746,
       "beats_baseline": true
     }
   },
-  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3253               0.3429         0.3852  1816\n2               0.3739               0.6150         0.7244  1169\n3               0.3758               0.8172         1.0803  1132\n4               0.3924               0.9881         1.4392  1106\n5               0.3757               1.1528         1.8167  1062\n6               0.3981               1.2921         2.1295  1053\n7               0.4191               1.3851         2.4104  1071",
+  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3251               0.3418         0.3852  1825\n2               0.3740               0.6150         0.7244  1169\n3               0.3759               0.8172         1.0803  1132\n4               0.3922               0.9881         1.4392  1106\n5               0.3759               1.1528         1.8167  1062\n6               0.3985               1.2874         2.1172  1062\n7               0.4192               1.3746         2.3851  1089",
   "by_rain_source": {
     "era5_proxy": {
-      "mae_model": 0.3511378595218826,
-      "n": 7527
+      "mae_model": 0.35135471205206376,
+      "n": 7563
     },
     "forecast": {
       "mae_model": 0.5798261116294777,
       "n": 882
     }
   },
-  "n_predictions": 8409,
+  "n_predictions": 8445,
   "drift_events": []
 }
