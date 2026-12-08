@@ -1,33 +1,33 @@
 {
   "per_horizon": {
     "1": {
-      "n": 1834,
+      "n": 1843,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3243,
-      "mae_persistence": 0.3406,
+      "mae_model": 0.3235,
+      "mae_persistence": 0.3397,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.3406,
+      "mae_best_baseline": 0.3397,
       "beats_baseline": true
     },
     "2": {
-      "n": 1178,
+      "n": 1187,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3727,
-      "mae_persistence": 0.6118,
+      "mae_model": 0.3716,
+      "mae_persistence": 0.6088,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.6118,
+      "mae_best_baseline": 0.6088,
       "beats_baseline": true
     },
     "3": {
-      "n": 1132,
+      "n": 1141,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3759,
-      "mae_persistence": 0.8172,
+      "mae_model": 0.3747,
+      "mae_persistence": 0.8131,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.8172,
+      "mae_best_baseline": 0.8131,
       "beats_baseline": true
     },
     "4": {
@@ -71,17 +71,17 @@
       "beats_baseline": true
     }
   },
-  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3243               0.3406         0.3828  1834\n2               0.3727               0.6118         0.7244  1178\n3               0.3759               0.8172         1.0803  1132\n4               0.3922               0.9881         1.4392  1106\n5               0.3759               1.1528         1.8167  1062\n6               0.3985               1.2874         2.1172  1062\n7               0.4192               1.3746         2.3851  1089",
+  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3235               0.3397         0.3811  1843\n2               0.3716               0.6088         0.7195  1187\n3               0.3747               0.8131         1.0803  1141\n4               0.3922               0.9881         1.4392  1106\n5               0.3759               1.1528         1.8167  1062\n6               0.3985               1.2874         2.1172  1062\n7               0.4192               1.3746         2.3851  1089",
   "by_rain_source": {
     "era5_proxy": {
-      "mae_model": 0.3509664932818234,
-      "n": 7581
+      "mae_model": 0.3504362907452765,
+      "n": 7608
     },
     "forecast": {
       "mae_model": 0.5798261116294777,
       "n": 882
     }
   },
-  "n_predictions": 8463,
+  "n_predictions": 8490,
   "drift_events": []
 }
