@@ -1,43 +1,43 @@
 {
   "per_horizon": {
     "1": {
-      "n": 1843,
+      "n": 1852,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3236,
-      "mae_persistence": 0.3397,
+      "mae_model": 0.3232,
+      "mae_persistence": 0.3389,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.3397,
+      "mae_best_baseline": 0.3389,
       "beats_baseline": true
     },
     "2": {
-      "n": 1187,
+      "n": 1196,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3716,
-      "mae_persistence": 0.6088,
+      "mae_model": 0.3699,
+      "mae_persistence": 0.6059,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.6088,
+      "mae_best_baseline": 0.6059,
       "beats_baseline": true
     },
     "3": {
-      "n": 1141,
+      "n": 1150,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3749,
-      "mae_persistence": 0.8131,
+      "mae_model": 0.373,
+      "mae_persistence": 0.8084,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.8131,
+      "mae_best_baseline": 0.8084,
       "beats_baseline": true
     },
     "4": {
-      "n": 1106,
+      "n": 1115,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3922,
-      "mae_persistence": 0.9881,
+      "mae_model": 0.3897,
+      "mae_persistence": 0.9817,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.9881,
+      "mae_best_baseline": 0.9817,
       "beats_baseline": true
     },
     "5": {
@@ -71,17 +71,17 @@
       "beats_baseline": true
     }
   },
-  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3236               0.3397         0.3811  1843\n2               0.3716               0.6088         0.7195  1187\n3               0.3749               0.8131         1.0803  1141\n4               0.3922               0.9881         1.4392  1106\n5               0.3759               1.1528         1.8167  1062\n6               0.3985               1.2874         2.1172  1062\n7               0.4192               1.3746         2.3851  1089",
+  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3232               0.3389         0.3803  1852\n2               0.3699               0.6059         0.7164  1196\n3               0.3730               0.8084         1.0739  1150\n4               0.3897               0.9817         1.4392  1115\n5               0.3759               1.1528         1.8167  1062\n6               0.3985               1.2874         2.1172  1062\n7               0.4192               1.3746         2.3851  1089",
   "by_rain_source": {
     "era5_proxy": {
-      "mae_model": 0.350486230901007,
-      "n": 7608
+      "mae_model": 0.3495312186710054,
+      "n": 7644
     },
     "forecast": {
       "mae_model": 0.5798261116294777,
       "n": 882
     }
   },
-  "n_predictions": 8490,
+  "n_predictions": 8526,
   "drift_events": []
 }

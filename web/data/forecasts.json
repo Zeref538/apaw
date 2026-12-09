@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:08:03",
+  "generated_at": "2026-12-09T21:54:17",
   "latest_observation": "2026-12-09",
   "data_age_days": 0,
   "dams": [
@@ -14,8 +14,8 @@
       "risk": "Normal",
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
-      "rain_7d": 2.7,
-      "rain_next_7d": 4.8,
+      "rain_7d": 2.6,
+      "rain_next_7d": 5.8,
       "observed": [
         {
           "date": "2026-10-10",
@@ -246,50 +246,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.097,
-          "pred_rwl_m": 749.563,
+          "pred_delta": -0.076,
+          "pred_rwl_m": 749.584,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.105,
-          "pred_rwl_m": 749.555,
+          "pred_delta": -0.1,
+          "pred_rwl_m": 749.56,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.152,
-          "pred_rwl_m": 749.508,
+          "pred_delta": -0.133,
+          "pred_rwl_m": 749.527,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.136,
-          "pred_rwl_m": 749.524,
+          "pred_delta": -0.127,
+          "pred_rwl_m": 749.533,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.241,
-          "pred_rwl_m": 749.419,
+          "pred_delta": -0.221,
+          "pred_rwl_m": 749.439,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.294,
-          "pred_rwl_m": 749.366,
+          "pred_delta": -0.261,
+          "pred_rwl_m": 749.399,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.346,
-          "pred_rwl_m": 749.314,
+          "pred_delta": -0.297,
+          "pred_rwl_m": 749.363,
           "beyond_observed_rise": false
         }
       ]
@@ -306,7 +306,7 @@
       "risk_note": "Forecast level reaches the normal high water level within 7 days; a gate release becomes likely.",
       "extrapolating": false,
       "rain_7d": 14.8,
-      "rain_next_7d": 5.4,
+      "rain_next_7d": 4.1,
       "observed": [
         {
           "date": "2026-10-10",
@@ -537,50 +537,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.116,
-          "pred_rwl_m": 212.894,
+          "pred_delta": -0.14,
+          "pred_rwl_m": 212.87,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.166,
-          "pred_rwl_m": 212.844,
+          "pred_delta": -0.228,
+          "pred_rwl_m": 212.782,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.214,
-          "pred_rwl_m": 212.796,
+          "pred_delta": -0.228,
+          "pred_rwl_m": 212.782,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.271,
-          "pred_rwl_m": 212.739,
+          "pred_delta": -0.317,
+          "pred_rwl_m": 212.693,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.223,
-          "pred_rwl_m": 212.787,
+          "pred_delta": -0.329,
+          "pred_rwl_m": 212.681,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.358,
-          "pred_rwl_m": 212.652,
+          "pred_delta": -0.502,
+          "pred_rwl_m": 212.508,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.165,
-          "pred_rwl_m": 212.845,
+          "pred_delta": -0.241,
+          "pred_rwl_m": 212.769,
           "beyond_observed_rise": false
         }
       ]
@@ -596,7 +596,7 @@
       "risk": "Normal",
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
-      "rain_7d": 1.0,
+      "rain_7d": 0.9,
       "rain_next_7d": 4.7,
       "observed": [
         {
@@ -828,50 +828,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.372,
-          "pred_rwl_m": 571.228,
+          "pred_delta": -0.194,
+          "pred_rwl_m": 571.406,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.125,
-          "pred_rwl_m": 571.475,
+          "pred_delta": -0.184,
+          "pred_rwl_m": 571.416,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.085,
-          "pred_rwl_m": 571.515,
+          "pred_delta": -0.001,
+          "pred_rwl_m": 571.599,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.07,
-          "pred_rwl_m": 571.53,
+          "pred_delta": -0.13,
+          "pred_rwl_m": 571.47,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.09,
-          "pred_rwl_m": 571.51,
+          "pred_delta": -0.101,
+          "pred_rwl_m": 571.499,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.276,
-          "pred_rwl_m": 571.324,
+          "pred_delta": -0.31,
+          "pred_rwl_m": 571.29,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.428,
-          "pred_rwl_m": 571.172,
+          "pred_delta": -0.465,
+          "pred_rwl_m": 571.135,
           "beyond_observed_rise": false
         }
       ]
@@ -887,8 +887,8 @@
       "risk": "Not rated",
       "risk_note": "PAGASA publishes no reference elevation for this dam.",
       "extrapolating": false,
-      "rain_7d": 39.9,
-      "rain_next_7d": 34.0,
+      "rain_7d": 39.8,
+      "rain_next_7d": 43.8,
       "observed": [
         {
           "date": "2026-10-10",
@@ -1119,50 +1119,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.053,
-          "pred_rwl_m": 286.117,
+          "pred_delta": -0.021,
+          "pred_rwl_m": 286.149,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.127,
-          "pred_rwl_m": 286.043,
+          "pred_delta": -0.134,
+          "pred_rwl_m": 286.036,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.163,
-          "pred_rwl_m": 286.007,
+          "pred_delta": -0.195,
+          "pred_rwl_m": 285.975,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.238,
-          "pred_rwl_m": 285.932,
+          "pred_delta": -0.259,
+          "pred_rwl_m": 285.911,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.268,
-          "pred_rwl_m": 285.902,
+          "pred_delta": -0.311,
+          "pred_rwl_m": 285.859,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.391,
-          "pred_rwl_m": 285.779,
+          "pred_delta": -0.439,
+          "pred_rwl_m": 285.731,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.357,
-          "pred_rwl_m": 285.813,
+          "pred_delta": -0.323,
+          "pred_rwl_m": 285.847,
           "beyond_observed_rise": false
         }
       ]
@@ -1179,7 +1179,7 @@
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
       "rain_7d": 8.4,
-      "rain_next_7d": 2.7,
+      "rain_next_7d": 0.9,
       "observed": [
         {
           "date": "2026-10-10",
@@ -1410,50 +1410,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": 0.021,
-          "pred_rwl_m": 100.241,
+          "pred_delta": 0.028,
+          "pred_rwl_m": 100.248,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": 0.066,
-          "pred_rwl_m": 100.286,
+          "pred_delta": 0.014,
+          "pred_rwl_m": 100.234,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": 0.039,
-          "pred_rwl_m": 100.259,
+          "pred_delta": 0.052,
+          "pred_rwl_m": 100.272,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": 0.006,
-          "pred_rwl_m": 100.226,
+          "pred_delta": 0.035,
+          "pred_rwl_m": 100.255,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.036,
-          "pred_rwl_m": 100.184,
+          "pred_delta": 0.012,
+          "pred_rwl_m": 100.232,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.085,
-          "pred_rwl_m": 100.135,
+          "pred_delta": -0.029,
+          "pred_rwl_m": 100.191,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.026,
-          "pred_rwl_m": 100.194,
+          "pred_delta": 0.006,
+          "pred_rwl_m": 100.226,
           "beyond_observed_rise": false
         }
       ]
@@ -1470,7 +1470,7 @@
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
       "rain_7d": 9.0,
-      "rain_next_7d": 1.9,
+      "rain_next_7d": 2.0,
       "observed": [
         {
           "date": "2026-10-10",
@@ -1701,50 +1701,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": 0.063,
-          "pred_rwl_m": 79.513,
+          "pred_delta": -0.03,
+          "pred_rwl_m": 79.42,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": 0.024,
-          "pred_rwl_m": 79.474,
+          "pred_delta": -0.095,
+          "pred_rwl_m": 79.355,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": 0.023,
-          "pred_rwl_m": 79.473,
+          "pred_delta": 0.072,
+          "pred_rwl_m": 79.522,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.126,
-          "pred_rwl_m": 79.324,
+          "pred_delta": 0.018,
+          "pred_rwl_m": 79.468,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.213,
-          "pred_rwl_m": 79.237,
+          "pred_delta": 0.004,
+          "pred_rwl_m": 79.454,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.346,
-          "pred_rwl_m": 79.104,
+          "pred_delta": -0.103,
+          "pred_rwl_m": 79.347,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.358,
-          "pred_rwl_m": 79.092,
+          "pred_delta": -0.261,
+          "pred_rwl_m": 79.189,
           "beyond_observed_rise": false
         }
       ]
@@ -1761,7 +1761,7 @@
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
       "rain_7d": 18.9,
-      "rain_next_7d": 14.0,
+      "rain_next_7d": 14.4,
       "observed": [
         {
           "date": "2026-10-10",
@@ -1999,43 +1999,43 @@
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.062,
-          "pred_rwl_m": 185.698,
+          "pred_delta": -0.113,
+          "pred_rwl_m": 185.647,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.121,
-          "pred_rwl_m": 185.639,
+          "pred_delta": -0.149,
+          "pred_rwl_m": 185.611,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.154,
-          "pred_rwl_m": 185.606,
+          "pred_delta": -0.212,
+          "pred_rwl_m": 185.548,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.213,
-          "pred_rwl_m": 185.547,
+          "pred_delta": -0.106,
+          "pred_rwl_m": 185.654,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.368,
-          "pred_rwl_m": 185.392,
+          "pred_delta": -0.223,
+          "pred_rwl_m": 185.537,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.42,
-          "pred_rwl_m": 185.34,
+          "pred_delta": -0.295,
+          "pred_rwl_m": 185.465,
           "beyond_observed_rise": false
         }
       ]
@@ -2052,7 +2052,7 @@
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
       "rain_7d": 6.8,
-      "rain_next_7d": 0.9,
+      "rain_next_7d": 0.6,
       "observed": [
         {
           "date": "2026-10-10",
@@ -2283,50 +2283,50 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.023,
-          "pred_rwl_m": 210.787,
+          "pred_delta": -0.039,
+          "pred_rwl_m": 210.771,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.017,
-          "pred_rwl_m": 210.793,
+          "pred_delta": -0.007,
+          "pred_rwl_m": 210.803,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.038,
-          "pred_rwl_m": 210.772,
+          "pred_delta": -0.026,
+          "pred_rwl_m": 210.784,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.03,
-          "pred_rwl_m": 210.78,
+          "pred_delta": -0.042,
+          "pred_rwl_m": 210.768,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.028,
-          "pred_rwl_m": 210.782,
+          "pred_delta": -0.039,
+          "pred_rwl_m": 210.771,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.031,
-          "pred_rwl_m": 210.779,
+          "pred_delta": -0.039,
+          "pred_rwl_m": 210.771,
           "beyond_observed_rise": false
         },
         {
           "horizon": 7,
           "target_date": "2026-12-16",
-          "pred_delta": -0.014,
-          "pred_rwl_m": 210.796,
+          "pred_delta": -0.039,
+          "pred_rwl_m": 210.771,
           "beyond_observed_rise": false
         }
       ]
@@ -2343,7 +2343,7 @@
       "risk_note": "Forecast level stays below the operating rule curve.",
       "extrapolating": false,
       "rain_7d": 1.1,
-      "rain_next_7d": 2.4,
+      "rain_next_7d": 3.2,
       "observed": [
         {
           "date": "2026-10-10",
@@ -2574,43 +2574,43 @@
         {
           "horizon": 1,
           "target_date": "2026-12-10",
-          "pred_delta": -0.218,
-          "pred_rwl_m": 275.242,
+          "pred_delta": -0.206,
+          "pred_rwl_m": 275.254,
           "beyond_observed_rise": false
         },
         {
           "horizon": 2,
           "target_date": "2026-12-11",
-          "pred_delta": -0.31,
-          "pred_rwl_m": 275.15,
+          "pred_delta": -0.309,
+          "pred_rwl_m": 275.151,
           "beyond_observed_rise": false
         },
         {
           "horizon": 3,
           "target_date": "2026-12-12",
-          "pred_delta": -0.31,
-          "pred_rwl_m": 275.15,
+          "pred_delta": -0.472,
+          "pred_rwl_m": 274.988,
           "beyond_observed_rise": false
         },
         {
           "horizon": 4,
           "target_date": "2026-12-13",
-          "pred_delta": -0.165,
-          "pred_rwl_m": 275.295,
+          "pred_delta": -0.21,
+          "pred_rwl_m": 275.25,
           "beyond_observed_rise": false
         },
         {
           "horizon": 5,
           "target_date": "2026-12-14",
-          "pred_delta": -0.422,
-          "pred_rwl_m": 275.038,
+          "pred_delta": -0.443,
+          "pred_rwl_m": 275.017,
           "beyond_observed_rise": false
         },
         {
           "horizon": 6,
           "target_date": "2026-12-15",
-          "pred_delta": -0.54,
-          "pred_rwl_m": 274.92,
+          "pred_delta": -0.566,
+          "pred_rwl_m": 274.894,
           "beyond_observed_rise": false
         },
         {
@@ -2905,43 +2905,43 @@
   "metrics_source": "live",
   "metrics_backtest": {
     "1": {
-      "n": 1843,
+      "n": 1852,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3236,
-      "mae_persistence": 0.3397,
+      "mae_model": 0.3232,
+      "mae_persistence": 0.3389,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.3397,
+      "mae_best_baseline": 0.3389,
       "beats_baseline": true
     },
     "2": {
-      "n": 1187,
+      "n": 1196,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3716,
-      "mae_persistence": 0.6088,
+      "mae_model": 0.3699,
+      "mae_persistence": 0.6059,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.6088,
+      "mae_best_baseline": 0.6059,
       "beats_baseline": true
     },
     "3": {
-      "n": 1141,
+      "n": 1150,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3749,
-      "mae_persistence": 0.8131,
+      "mae_model": 0.373,
+      "mae_persistence": 0.8084,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.8131,
+      "mae_best_baseline": 0.8084,
       "beats_baseline": true
     },
     "4": {
-      "n": 1106,
+      "n": 1115,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3922,
-      "mae_persistence": 0.9881,
+      "mae_model": 0.3897,
+      "mae_persistence": 0.9817,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.9881,
+      "mae_best_baseline": 0.9817,
       "beats_baseline": true
     },
     "5": {
@@ -2977,8 +2977,8 @@
   },
   "metrics_by_rain_source": {
     "era5_proxy": {
-      "mae_model": 0.350486230901007,
-      "n": 7608
+      "mae_model": 0.3495312186710054,
+      "n": 7644
     },
     "forecast": {
       "mae_model": 0.5798261116294777,
@@ -3785,7 +3785,7 @@
       "roll_abs_err_persistence": 0.365
     }
   ],
-  "scored_this_run": 27,
+  "scored_this_run": 0,
   "drift_events_this_run": [],
   "disclaimer": "Educational forecast, not an official warning. PAGASA and your local disaster risk reduction office are the authorities."
 }
