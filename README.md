@@ -47,11 +47,11 @@ A horizon with fewer than 200 scored forecasts is shown with its count and **not
 
 | Horizon | APAW | Persistence | Best baseline | n | Verdict |
 |---|---|---|---|---|---|
-| +1d | **0.323** | 0.339 | 0.339 persistence | 1852 | **APAW** |
-| +2d | **0.370** | 0.606 | 0.606 persistence | 1196 | **APAW** |
-| +3d | **0.373** | 0.808 | 0.808 persistence | 1150 | **APAW** |
-| +4d | **0.390** | 0.982 | 0.982 persistence | 1115 | **APAW** |
-| +5d | **0.376** | 1.153 | 1.153 persistence | 1062 | **APAW** |
+| +1d | **0.322** | 0.338 | 0.338 persistence | 1861 | **APAW** |
+| +2d | **0.369** | 0.603 | 0.603 persistence | 1205 | **APAW** |
+| +3d | **0.371** | 0.804 | 0.804 persistence | 1159 | **APAW** |
+| +4d | **0.387** | 0.976 | 0.976 persistence | 1124 | **APAW** |
+| +5d | **0.373** | 1.145 | 1.145 persistence | 1071 | **APAW** |
 | +6d | **0.399** | 1.287 | 1.287 persistence | 1062 | **APAW** |
 | +7d | **0.419** | 1.375 | 1.375 persistence | 1089 | **APAW** |
 
@@ -59,7 +59,7 @@ A horizon with fewer than 200 scored forecasts is shown with its count and **not
 
 **APAW beats both naive baselines at all 7 horizons, and every one of them clears the 200-forecast bar.** This is the full claim: no horizon is resting on a small sample.
 
-Split by rain source: 0.350 m for ERA5-proxy rows (n=7644) against 0.580 m for real archived forecasts (n=882). Those groups differ by **era** as well as by rain source, so the gap is not a clean measure of what the shortcut is worth. It is published because the shortcut exists, not as a finding.
+Split by rain source: 0.348 m for ERA5-proxy rows (n=7689) against 0.580 m for real archived forecasts (n=882). Those groups differ by **era** as well as by rain source, so the gap is not a clean measure of what the shortcut is worth. It is published because the shortcut exists, not as a finding.
 
 <!-- APAW:SCOREBOARD:END -->
 
