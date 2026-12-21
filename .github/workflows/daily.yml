@@ -32,6 +32,23 @@ jobs:
 
       - run: uv sync --group dev
 
+      # Scrape and save the raw reading FIRST. The model rebuild below can take
+      # long enough to kill the runner, and a reading PAGASA no longer shows
+      # cannot be fetched again (lost 2026-12-12 to 2026-12-22 this way).
+      - name: Scrape dam levels
+        id: scrape
+        run: uv run python data/fetch_dams.py
+
+      - name: Save the raw reading
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "data: apaw scrape $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push
+
       # Model state is a Mondrian forest that grows a node per observation: 
       # ~88 MB and rising. Committing that twice a day would bloat the repo
       # until it hit GitHub's file limit, so it lives in the Actions cache
@@ -47,8 +64,16 @@ jobs:
           restore-keys: apaw-state-
 
       - name: Rebuild model state if the cache missed
+        id: rebuild
+        # A full replay outgrew the runner (killed after 9-17 min, 2026-12-09
+        # on). Cap it so the run ends cleanly; the reading is already saved.
+        timeout-minutes: 30
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ ! -f model/state/models.pkl ]; then
+            # Fast path: the last good state, kept as a release asset.
+            gh release download model-state -p models.pkl -D model/state 2>/dev/null && exit 0
             echo "no cached state; replaying history"
             # modeling_table.csv is derived and gitignored, so it has to be
             # rebuilt from the committed source CSVs before the replay can
@@ -57,6 +82,15 @@ jobs:
             uv run python eval/backtest.py
           fi
 
+      # Save now, not only in the cache Post step, so a later crash cannot
+      # throw the rebuilt state away and force the same replay next run.
+      - name: Save model state
+        if: steps.rebuild.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: model/state
+          key: apaw-state-${{ github.run_id }}-early
+
       # Surfaces a PAGASA layout change without blocking collection: if the
       # table really did move, the parser raises and writes nothing anyway.
       - name: Tests
@@ -64,14 +98,16 @@ jobs:
         continue-on-error: true
         run: uv run pytest -q
 
-      - name: Scrape dam levels
-        id: scrape
-        run: uv run python data/fetch_dams.py
-
       - name: Run the loop
         id: loop
         continue-on-error: true
         run: uv run python pipeline/run.py
+
+      - name: Publish model state
+        if: steps.loop.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload model-state model/state/models.pkl --clobber
 
       - name: Commit
         if: always()
