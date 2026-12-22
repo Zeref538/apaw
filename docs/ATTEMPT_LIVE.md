@@ -56,3 +56,34 @@ The chosen candidate is the one with the lowest mean pooled ratio on the choose 
 - the same three hold when the weight is applied to the issued forecasts themselves.
 
 The seeds come from a replay of the live loop: warm up on history before 2026-08-09, then predict from the features stored in the ledger, learning each label only once it lands.
+
+## Results
+
+Run once on 2026-12-23. Script: `eval/attempt_live.py`.
+
+**Nothing won. No candidate is in the live path.**
+
+Choose rows (n=4,626), pooled ratio, mean of 3 seeds (replay without a weight: 0.840; issued: 0.860):
+
+| Candidate | 3 seeds | Applied to issued forecasts |
+|---|---|---|
+| A: weight per horizon | 0.822 | 0.851 |
+| B: weight per dam | 0.775 | 0.798 |
+| C: w=0.5 | 0.862 | 0.887 |
+
+B was chosen. Holdout (n=1,791, 35 issue dates), scored once:
+
+| | Issued | B | Better by | 95% interval of ratio difference |
+|---|---|---|---|---|
+| Mean of 3 seeds | 0.979 | 0.943 (seeds 0.949, 0.916, 0.965) | 3.6% | -0.008 to 0.077 |
+| Weight on issued forecasts | 0.979 | 0.929 | 5.0% | 0.019 to 0.076 |
+
+B was ahead at all 7 horizons in both rows, but the 3-seed test misses the 5% bar and its interval includes zero. By the rule it does not ship, and the bar is not moved. The holdout is now spent for these candidates; a fresh try needs dates after 2026-12-11.
+
+The same replay without a weight scored 0.9995 on the holdout (2% worse than issued, interval -0.059 to 0.014), so a replay is not an exact copy of what was served.
+
+## The backtest fix
+
+`eval/backtest.py` now learns a label only once its target date has arrived, and `tests/test_backtest.py` fails on the old code. This is a bug fix, not a candidate. It does change the learn order of a state rebuilt from history, which now matches the live loop's; whether that moves live accuracy is not measured.
+
+Rebuild measured on a laptop, 8,715 rows: 65 s, 5.5 GB peak memory, 410 MB state file.
