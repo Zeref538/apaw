@@ -1,19 +1,19 @@
 {
-  "days_collected": 115,
+  "days_collected": 117,
   "min_days": 30,
   "basins": 18,
   "watch_days_seen": 279,
   "status": "scored",
   "per_horizon": {
     "1": {
-      "n": 1998,
+      "n": 2016,
       "model": {
-        "accuracy": 0.9124124124124124,
+        "accuracy": 0.9131944444444444,
         "recall": 0.8061224489795918,
         "precision": 0.33617021276595743
       },
       "persistence": {
-        "accuracy": 0.9814814814814815,
+        "accuracy": 0.9816468253968254,
         "recall": 0.8367346938775511,
         "precision": 0.7961165048543689
       },
