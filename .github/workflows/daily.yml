@@ -65,8 +65,9 @@ jobs:
 
       - name: Rebuild model state if the cache missed
         id: rebuild
-        # A full replay outgrew the runner (killed after 9-17 min, 2026-12-09
-        # on). Cap it so the run ends cleanly; the reading is already saved.
+        # Seconds on river 0.27. On 0.25 it ran the machine out of memory
+        # (2026-12-09 to 2026-12-22). Capped so a repeat ends cleanly; the
+        # reading is already saved.
         timeout-minutes: 30
         env:
           GH_TOKEN: ${{ github.token }}
