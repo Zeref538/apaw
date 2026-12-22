@@ -1,15 +1,16 @@
 """Chronological prequential backtest: predict, then learn. Never the reverse.
 
-Every labeled row is predicted by a model that has only ever seen strictly
-earlier rows, so there is no leakage and no train/test split to get wrong.
-This is also exactly how the live loop behaves, which means the backtest error
-and the production error are measuring the same thing.
+A label is learned only once its target date has arrived, which is how the
+live loop behaves. Learning it right after predicting is a leak: the next row is
+the same dam and day one horizon longer, so the model has just been told almost
+the answer.
 
 Writes eval/metrics.json and eval/learning_curve.csv.
 """
 
 from __future__ import annotations
 
+import heapq
 import json
 import sys
 from pathlib import Path
@@ -40,16 +41,26 @@ def run(table: pd.DataFrame) -> pd.DataFrame:
     drift_events = []
     records = []
 
-    for row in labeled.to_dict("records"):
-        dam, horizon = row["dam"], int(row["horizon"])
-        key = (dam, horizon)
-        if key not in detectors:
-            detectors[key] = new_detector()
+    pending: list = []  # (target date, order, features, dam, horizon, actual, error)
 
+    def learn_landed(today=None):
+        while pending and (today is None or pending[0][0] <= today):
+            landed, _, feats, dam, horizon, actual, err = heapq.heappop(pending)
+            model.learn(feats, dam, actual)
+            detector = detectors.setdefault((dam, horizon), new_detector())
+            detector.update(err)
+            if detector.drift_detected:
+                drift_events.append({"date": str(landed.date()), "dam": dam,
+                                     "horizon": horizon})
+
+    for n, row in enumerate(labeled.to_dict("records")):
+        issued = pd.Timestamp(row["date"])
+        learn_landed(issued)
+        dam, horizon = row["dam"], int(row["horizon"])
         feats = model.raw_features(row, horizon)
         actual = float(row["target_delta"])
 
-        # Predict with a model that has seen only earlier rows.
+        # Predict with a model that has seen only labels that had landed.
         pred = model.predict(feats, dam)
 
         rec = {
@@ -67,13 +78,12 @@ def run(table: pd.DataFrame) -> pd.DataFrame:
             rec[f"abs_err_{name}"] = abs(base - actual)
         records.append(rec)
 
-        # Then learn from it.
-        model.learn(feats, dam, actual)
+        # Learn it later, when the day it predicts arrives.
+        heapq.heappush(pending, (issued + pd.Timedelta(days=horizon), n, feats,
+                                 dam, horizon, actual, rec["abs_err_model"]))
 
-        detectors[key].update(rec["abs_err_model"])
-        if detectors[key].drift_detected:
-            drift_events.append({"date": str(row["date"]), "dam": row["dam"],
-                                 "horizon": int(row["horizon"])})
+    # Every remaining label is observed by now; the live loop starts from here.
+    learn_landed()
 
     results = pd.DataFrame(records)
     results.attrs["drift_events"] = drift_events
