@@ -92,17 +92,20 @@ jobs:
           path: model/state
           key: apaw-state-${{ github.run_id }}-early
 
-      # Surfaces a PAGASA layout change without blocking collection: if the
-      # table really did move, the parser raises and writes nothing anyway.
-      - name: Tests
-        id: tests
-        continue-on-error: true
-        run: uv run pytest -q
-
       - name: Run the loop
         id: loop
         continue-on-error: true
         run: uv run python pipeline/run.py
+
+      # Surfaces a PAGASA layout change without blocking collection: if the
+      # table really did move, the parser raises and writes nothing anyway.
+      # After the loop, because the loop is what refreshes the weather. Before
+      # it, the first run after a gap of a week checks new dam readings against
+      # old weather and fails (2026-12-22).
+      - name: Tests
+        id: tests
+        continue-on-error: true
+        run: uv run pytest -q
 
       - name: Publish model state
         if: steps.loop.outcome == 'success'
