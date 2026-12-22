@@ -1,87 +1,108 @@
 {
   "per_horizon": {
     "1": {
-      "n": 1870,
+      "n": 1897,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3208,
-      "mae_persistence": 0.3366,
+      "mae_model": 0.3488,
+      "mae_persistence": 0.3349,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.3366,
-      "beats_baseline": true
+      "mae_best_baseline": 0.3349,
+      "beats_baseline": false
     },
     "2": {
-      "n": 1214,
+      "n": 1232,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3663,
-      "mae_persistence": 0.5999,
+      "mae_model": 0.5333,
+      "mae_persistence": 0.5951,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.5999,
+      "mae_best_baseline": 0.5951,
       "beats_baseline": true
     },
     "3": {
-      "n": 1168,
+      "n": 1177,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3694,
-      "mae_persistence": 0.8006,
+      "mae_model": 0.6932,
+      "mae_persistence": 0.7967,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.8006,
+      "mae_best_baseline": 0.7967,
       "beats_baseline": true
     },
     "4": {
-      "n": 1133,
+      "n": 1142,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.3852,
-      "mae_persistence": 0.9714,
+      "mae_model": 0.8339,
+      "mae_persistence": 0.9673,
       "best_baseline": "persistence",
-      "mae_best_baseline": 0.9714,
+      "mae_best_baseline": 0.9673,
       "beats_baseline": true
     },
     "5": {
-      "n": 1080,
-      "enough_data": true,
-      "min_scored": 200,
-      "mae_model": 0.3714,
-      "mae_persistence": 1.1388,
-      "best_baseline": "persistence",
-      "mae_best_baseline": 1.1388,
-      "beats_baseline": true
-    },
-    "6": {
-      "n": 1071,
-      "enough_data": true,
-      "min_scored": 200,
-      "mae_model": 0.3961,
-      "mae_persistence": 1.2796,
-      "best_baseline": "persistence",
-      "mae_best_baseline": 1.2796,
-      "beats_baseline": true
-    },
-    "7": {
       "n": 1089,
       "enough_data": true,
       "min_scored": 200,
-      "mae_model": 0.4192,
-      "mae_persistence": 1.3746,
+      "mae_model": 0.9742,
+      "mae_persistence": 1.1337,
       "best_baseline": "persistence",
-      "mae_best_baseline": 1.3746,
+      "mae_best_baseline": 1.1337,
+      "beats_baseline": true
+    },
+    "6": {
+      "n": 1080,
+      "enough_data": true,
+      "min_scored": 200,
+      "mae_model": 1.0984,
+      "mae_persistence": 1.2731,
+      "best_baseline": "persistence",
+      "mae_best_baseline": 1.2731,
+      "beats_baseline": true
+    },
+    "7": {
+      "n": 1098,
+      "enough_data": true,
+      "min_scored": 200,
+      "mae_model": 1.1947,
+      "mae_persistence": 1.3673,
+      "best_baseline": "persistence",
+      "mae_best_baseline": 1.3673,
       "beats_baseline": true
     }
   },
-  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3208               0.3366         0.3764  1870\n2               0.3663               0.5999         0.7108  1214\n3               0.3694               0.8006         1.0644  1168\n4               0.3852               0.9714         1.4237  1133\n5               0.3714               1.1388         1.8058  1080\n6               0.3961               1.2796         2.1172  1071\n7               0.4192               1.3746         2.3851  1089",
+  "per_horizon_table": "         abs_err_model  abs_err_persistence  abs_err_drift     n\nhorizon                                                         \n1               0.3488               0.3349         0.3747  1897\n2               0.5333               0.5951         0.7065  1232\n3               0.6932               0.7967         1.0587  1177\n4               0.8339               0.9673         1.4183  1142\n5               0.9742               1.1337         1.7971  1089\n6               1.0984               1.2731         2.1055  1080\n7               1.1947               1.3673         2.3851  1098",
   "by_rain_source": {
     "era5_proxy": {
-      "mae_model": 0.34649432781006884,
-      "n": 7743
+      "mae_model": 0.6400107101855245,
+      "n": 7833
     },
     "forecast": {
-      "mae_model": 0.5798261116294777,
+      "mae_model": 1.8512565187601377,
       "n": 882
     }
   },
-  "n_predictions": 8625,
-  "drift_events": []
+  "n_predictions": 8715,
+  "drift_events": [
+    {
+      "date": "2026-09-12",
+      "dam": "San Roque",
+      "horizon": 1
+    },
+    {
+      "date": "2026-11-06",
+      "dam": "Pantabangan",
+      "horizon": 7
+    },
+    {
+      "date": "2026-11-08",
+      "dam": "Pantabangan",
+      "horizon": 6
+    },
+    {
+      "date": "2026-12-09",
+      "dam": "Pantabangan",
+      "horizon": 3
+    }
+  ]
 }

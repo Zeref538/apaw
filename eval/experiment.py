@@ -19,6 +19,10 @@ Everything here must stay deployable under the incremental rule in CLAUDE.md:
 River estimators with learn_one, no batch refit. A config that cannot run in
 the live loop is not a candidate no matter how well it scores.
 
+Known leak: each label is learned right after its row is predicted, before its
+target date. eval/backtest.py no longer does this; this search has not been
+re-run, so its scores are too good.
+
     uv run python eval/experiment.py            # the full search
     uv run python eval/experiment.py --quick    # a small sanity subset
 """

@@ -663,7 +663,7 @@
   <div class="console-head"><span class="step-no">01</span><span class="caps">The result</span></div>
   <div class="console-body">
     <div class="console-side"><div class="side-stick">
-    <h2 data-mode="plain">Ahead of the naive guess at every range, by less than the backtest said</h2>
+    <h2 data-mode="plain">How the real forecasts compare with the naive guess</h2>
     <h2 data-mode="expert">Live MAE below persistence at {{LIVE_AHEAD}}/{{N_H}} horizons, {{LIVE_RANKED}} of them past the 200-forecast gate</h2>
     </div></div>
     <div class="console-main">
@@ -762,8 +762,8 @@
   </p>
   <p data-mode="expert">
     The model state is never refit from scratch. On a cache miss it is rebuilt by
-    replaying the committed history through the same predict-then-learn pass, so the
-    rebuilt state equals the live one. Features at issue time use observations up to
+    replaying the committed history, learning each label only once its target date has
+    arrived, as the live loop does. Features at issue time use observations up to
     <i>t</i> and the rain forecast archived at the lead time that would have been
     available; tests pin that no backward window reads <i>t</i>+1.
   </p>
@@ -804,6 +804,10 @@
     <thead><tr><th>&nbsp;</th><th class="num">Older dates (ranked on)</th><th class="num">Newer dates (seen once)</th></tr></thead>
     <tbody><tr><td>Winner: error as a share of the naive guess's</td><td class="num">{{DEV}}</td><td class="num">{{HOLD}}</td></tr></tbody>
   </table></div>
+  <p class="small muted">
+    Correction: the search learned each answer right after predicting it, which leaks
+    into the next forecast range. Both scores in this table are too good.
+  </p>
   <p>
     It barely moved on dates it had never been allowed to see. That small gap, not the
     win itself, is the evidence that the search found something real.
@@ -826,23 +830,21 @@
   <div class="console-head"><span class="step-no">05</span><span class="caps">Backtest versus live</span></div>
   <div class="console-body">
     <div class="console-side"><div class="side-stick">
-    <h2 data-mode="plain">The practice test flattered it</h2>
-    <h2 data-mode="expert">Backtest margins of {{BT_MIN}} to {{BT_MAX}}% shrink to {{LIVE_MIN}} to {{LIVE_MAX}}% live</h2>
+    <h2 data-mode="plain">The practice test was leaking answers</h2>
+    <h2 data-mode="expert">Backtest learned labels before they landed; now fixed</h2>
     </div></div>
     <div class="console-main">
   <p data-mode="plain">
-    Before going live, APAW was tested by replaying the history it could recover. That
-    replay said it beat the naive guess by up to {{BT_MAX}}%. The real, day-by-day
-    forecasts since then beat it by {{LIVE_MIN}} to {{LIVE_MAX}}%. Still ahead
-    everywhere, by less. For weeks the README kept showing only the replay, because
-    that file only updates when the replay re-runs. It now shows both.
+    The replay of past data used to learn each answer right after guessing it, so the
+    next guess for the same dam already half knew the result. That made the replay look
+    far better than the real forecasts. It now waits for the day to arrive, and the two
+    agree much more closely.
   </p>
   <p data-mode="expert">
-    <code>eval/metrics.json</code> comes from <code>backtest.py</code>, which only runs on
-    a model-state cache miss, so the published scoreboard sat still while the live
-    ledger grew. The live period is also a different era: wet-season September, with
-    errors several times larger than the recovered history. Both tables are now
-    rendered on every run, labelled.
+    <code>eval/backtest.py</code> now releases a label only when its target date is on or
+    before the issue date being predicted. Before the fix, consecutive horizons of one
+    dam and day shared their features, so learning horizon <i>h</i> gave away most of
+    <i>h</i>+1. The two tables still cover different dates.
   </p>
   <figure>
     <div class="legend">

@@ -21,6 +21,7 @@ collecting one, and the evaluation discipline is the point of the project.
 | model | one pooled `river` AMFRegressor (Mondrian forest, 50 trees, aggregation off), dam one-hot + horizon numeric |
 | data | 1,517 dam observations, 9 dams, 22 river basins, Open-Meteo catchment rainfall |
 | evaluation | prequential, predict, then learn, in strict date order; 1,794 scored forecasts |
+| correction | the 0.615 / 0.617 scores and the old backtest margins leaked future labels; quote only the live table in the README |
 | result | **beats persistence and drift at all 7 horizons** (+1d 0.323 m vs 0.362 m, n=853) |
 | model search | 3,776 configurations, ranked on dates < 2025-11-01, holdout scored once |
 | generalisation | **dev 0.615 → holdout 0.617** mean ratio to best baseline, 7/7 horizons |
