@@ -102,9 +102,8 @@ One `AMFRegressor` (Mondrian forest, 50 trees, `use_aggregation=False`) for
 every dam and horizon, wrapped in `model/online.py:Nowcaster` along with the
 causal feature standardiser and per-dam target scale it needs. Chosen by a
 3,776-configuration search that ranked on dates before 2025-11-01 and scored
-the winner once on the dates after: dev 0.615 -> holdout 0.617 mean ratio to
-the best baseline, beating both baselines at all seven horizons. The near-zero
-dev-to-holdout slippage is the evidence the result is real. It replaced a
+the winner once on the dates after. Those scores (0.615, 0.617) leaked future
+labels and are too good, see `docs/ATTEMPT_LIVE.md`. It replaced a
 per-(dam, horizon) linear model that scored 0.991 and won 3 of 7.
 
 ## The docs update themselves

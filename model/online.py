@@ -19,10 +19,9 @@ every dam and horizon into a single model, with the dam as a one-hot feature
 and the horizon as a numeric one, was worth far more than any change of
 estimator, because it turns ~94 rows into ~1,750.
 
-The chosen configuration beat both naive baselines at all seven horizons on
-the held-out period, with dev 0.615 -> holdout 0.617 mean ratio: essentially
-no slippage, which is what says the search found a real effect rather than
-fitting itself to the evaluation set.
+That search learned each label right after predicting it, which leaks into the
+next horizon, so its scores (0.615 dev, 0.617 holdout) are too good. The live
+table in README.md is the number to quote.
 
 Read model/README.md before changing any of this.
 """

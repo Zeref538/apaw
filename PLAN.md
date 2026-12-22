@@ -81,7 +81,8 @@ web/       static dashboard (GitHub Pages)
       that count is not written down here, `eval/render_readme.py` regenerates
       it into README.md on every pipeline run.
 
-**Gate met:** dev 0.615 -> holdout 0.617, i.e. the search did not fit itself.
+**Correction, 2026-12-23:** the search scores (dev 0.615, holdout 0.617) leaked
+future labels, so this gate was not really met. See `docs/ATTEMPT_LIVE.md`.
 
 ## What's next
 
