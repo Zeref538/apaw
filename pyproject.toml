@@ -7,9 +7,10 @@ dependencies = [
     "pandas>=2.2,<3",
     "lxml>=6.1,<7",       # pandas.read_html backend
     "requests>=2.32,<3",
-    # 0.21 ships no cp313 wheel and its sdist fails to cythonize; 0.25 has
-    # wheels for 3.11-3.14.
-    "river>=0.25,<0.26",  # online learning + ADWIN drift detection
+    # 0.27 keeps the Mondrian trees in compiled code. On 0.25 they were Python
+    # objects, and replaying the history needed more than the 15.7 GB the
+    # GitHub runner has, so every daily run was killed from 2026-12-12 on.
+    "river>=0.27,<0.28",  # online learning + ADWIN drift detection
 ]
 
 [dependency-groups]
