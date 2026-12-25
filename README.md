@@ -9,7 +9,7 @@ Forecasts reservoir water level 1–7 days ahead for the nine major dams PAGASA
 publishes, learns from every new observation, and reports the horizons where a
 naive baseline still beats it.
 
-**[Live dashboard →](https://zeref538.github.io/apaw/)** · **[Case study →](https://zeref538.github.io/apaw/web/case-study.html)**
+**[Live dashboard →](https://apaw-zeref.vercel.app/)** · **[Case study →](https://apaw-zeref.vercel.app/case-study.html)**
 
 Runs entirely on free infrastructure: GitHub Actions, open data, Open-Meteo,
 GitHub Pages. No API keys, no paid compute.
@@ -201,7 +201,7 @@ data/     scrapers, the committed observation record, feature build
 model/    River models, one per (dam, horizon), pickled state
 eval/     baselines, prequential backtest, risk rules, prediction ledger
 pipeline/ run.py, the loop
-web/      static dashboard (GitHub Pages)
+web/      static dashboard (Vercel, https://apaw-zeref.vercel.app/)
 ```
 
 ## Design notes

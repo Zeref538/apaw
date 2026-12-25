@@ -54,7 +54,7 @@ polygon. It is educational, not a flood advisory, PAGASA and the LGUs are the
 authorities, and the disclaimer is permanent.
 
 **Links:** repo https://github.com/Zeref538/apaw · live dashboard
-https://zeref538.github.io/apaw/
+https://apaw-zeref.vercel.app/
 
 ---
 
@@ -86,7 +86,7 @@ No `App.jsx` change is needed, `groups: ["ML & Forecasting"]` already exists in
       "/projects/apaw-4.jpg",
     ],
     link: "https://github.com/Zeref538/apaw",
-    demo: "https://zeref538.github.io/apaw/",
+    demo: "https://apaw-zeref.vercel.app/",
     demoLabel: "live dashboard",
     highlights: [
       "Built the dataset the model learns from: PAGASA keeps no archive, so a twice-daily collector commits every reading and the scrape runs before the model, a modelling bug can never cost an observation that cannot be re-fetched",
@@ -107,7 +107,7 @@ No `App.jsx` change is needed, `groups: ["ML & Forecasting"]` already exists in
 | `apaw-3.jpg` | the "Where it wins, where it loses" scoreboard, solid bars for ranked horizons, striped for provisional |
 | `apaw-4.jpg` | the learning curve, model vs persistence over calendar time |
 
-Take them from https://zeref538.github.io/apaw/ in **dark mode**, which is the
+Take them from https://apaw-zeref.vercel.app/ in **dark mode**, which is the
 project's stronger look and contrasts with Hangin's screenshots.
 
 ## A note on the numbers

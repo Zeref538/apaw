@@ -11,7 +11,7 @@ for *to overflow*. It forecasts reservoir water level 1–7 days ahead for the
 nine major Luzon dams, flags spill risk in plain language, tracks which river
 basins are under flood watch nationwide, and improves itself on every run.
 
-Live: https://zeref538.github.io/apaw/ · Repo: https://github.com/Zeref538/apaw
+Live: https://apaw-zeref.vercel.app/ · Repo: https://github.com/Zeref538/apaw
 
 The one-sentence identity: **a live ML system that learns every cycle and
 proves it with a visible learning curve, all on free infrastructure.**
