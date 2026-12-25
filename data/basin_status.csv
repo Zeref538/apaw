@@ -118,7 +118,7 @@ Abra,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Abra,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Abra,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Abra,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Abra,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Abra,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Agno,Flood Watch,True,river_basin,2026-08-09,2026-08-09T12:47:37
 Agno,Flood Watch,True,river_basin,2026-08-10,2026-08-10T09:41:09
 Agno,Flood Watch,True,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -238,7 +238,7 @@ Agno,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Agno,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Agno,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Agno,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Agno,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Agno,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Agus,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Agus,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Agus,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -358,7 +358,7 @@ Agus,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Agus,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Agus,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Agus,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Agus,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Agus,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Agusan,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Agusan,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Agusan,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -478,7 +478,7 @@ Agusan,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Agusan,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Agusan,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Agusan,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Agusan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Agusan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Ambuklao-Binga-San Roque Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-09,2026-08-09T12:47:37
 Ambuklao-Binga-San Roque Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-10,2026-08-10T09:41:09
 Ambuklao-Binga-San Roque Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-11,2026-08-11T07:45:54
@@ -598,7 +598,7 @@ Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-2
 Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-22,2026-12-22T18:11:45
 Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-23,2026-12-23T14:13:29
 Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-24,2026-12-24T14:15:56
-Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:37
+Ambuklao-Binga-San Roque Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:47
 Angat Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-09,2026-08-09T12:47:37
 Angat Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-10,2026-08-10T09:41:09
 Angat Sub-basin,Flood Watch,True,dam_sub_basin,2026-08-11,2026-08-11T07:45:54
@@ -718,7 +718,7 @@ Angat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-21,2026-12-21T16:35:
 Angat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-22,2026-12-22T18:11:45
 Angat Sub-basin,Flood Watch,True,dam_sub_basin,2026-12-23,2026-12-23T14:13:29
 Angat Sub-basin,Flood Watch,True,dam_sub_basin,2026-12-24,2026-12-24T14:15:56
-Angat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:37
+Angat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:47
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -838,7 +838,7 @@ Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Apayao-Abulug,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Bicol,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Bicol,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Bicol,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -958,7 +958,7 @@ Bicol,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Bicol,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Bicol,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Bicol,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Bicol,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Bicol,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1078,7 +1078,7 @@ Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Buayan-Malungon,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Cagayan,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Cagayan,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Cagayan,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1198,7 +1198,7 @@ Cagayan,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Cagayan,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Cagayan,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Cagayan,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Cagayan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Cagayan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1318,7 +1318,7 @@ Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Cagayan De Oro,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Davao,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Davao,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Davao,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1438,7 +1438,7 @@ Davao,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Davao,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Davao,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Davao,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Davao,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Davao,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1558,7 +1558,7 @@ Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Ilog-Hilabangan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Jalaur,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Jalaur,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Jalaur,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1678,7 +1678,7 @@ Jalaur,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Jalaur,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Jalaur,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Jalaur,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Jalaur,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Jalaur,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-09,2026-08-09T12:47:37
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-10,2026-08-10T09:41:09
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-11,2026-08-11T07:45:54
@@ -1798,7 +1798,7 @@ Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-21,2026-12-21T16:35:
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-22,2026-12-22T18:11:45
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-23,2026-12-23T14:13:29
 Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-24,2026-12-24T14:15:56
-Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:37
+Magat Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:47
 Mindanao,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Mindanao,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Mindanao,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -1918,7 +1918,7 @@ Mindanao,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Mindanao,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Mindanao,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Mindanao,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Mindanao,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Mindanao,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 NCR/Pasig Marikina Laguna de Bay,Flood Watch,True,river_basin,2026-08-09,2026-08-09T12:47:37
 NCR/Pasig Marikina Laguna de Bay,Flood Watch,True,river_basin,2026-08-10,2026-08-10T09:41:09
 NCR/Pasig Marikina Laguna de Bay,Flood Watch,True,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -2038,7 +2038,7 @@ NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-21,20
 NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+NCR/Pasig Marikina Laguna de Bay,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Pampanga,Flood Watch,True,river_basin,2026-08-09,2026-08-09T12:47:37
 Pampanga,Flood Watch,True,river_basin,2026-08-10,2026-08-10T09:41:09
 Pampanga,Flood Watch,True,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -2158,7 +2158,7 @@ Pampanga,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Pampanga,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Pampanga,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Pampanga,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Pampanga,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Pampanga,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Panay,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Panay,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Panay,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -2278,7 +2278,7 @@ Panay,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Panay,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Panay,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Panay,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Panay,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Panay,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-09,2026-08-09T12:47:37
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-10,2026-08-10T09:41:09
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-08-11,2026-08-11T07:45:54
@@ -2398,7 +2398,7 @@ Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-21,2026-12-21T
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-22,2026-12-22T18:11:45
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-23,2026-12-23T14:13:29
 Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-24,2026-12-24T14:15:56
-Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:37
+Pantabangan Sub-basin,Non-Flood Watch,False,dam_sub_basin,2026-12-25,2026-12-25T06:35:47
 Tagoloan,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Tagoloan,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Tagoloan,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -2518,7 +2518,7 @@ Tagoloan,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Tagoloan,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Tagoloan,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Tagoloan,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Tagoloan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Tagoloan,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-08-09,2026-08-09T12:47:37
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-08-10,2026-08-10T09:41:09
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-08-11,2026-08-11T07:45:54
@@ -2638,4 +2638,4 @@ Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-21,2026-12-21T16:35:50
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-22,2026-12-22T18:11:45
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-23,2026-12-23T14:13:29
 Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-24,2026-12-24T14:15:56
-Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:37
+Tagum-Libuganon,Non-Flood Watch,False,river_basin,2026-12-25,2026-12-25T06:35:47
