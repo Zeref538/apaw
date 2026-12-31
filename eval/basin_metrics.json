@@ -1,47 +1,47 @@
 {
-  "days_collected": 125,
+  "days_collected": 126,
   "min_days": 30,
   "basins": 18,
   "watch_days_seen": 279,
   "status": "scored",
   "per_horizon": {
     "1": {
-      "n": 2160,
+      "n": 2178,
       "model": {
-        "accuracy": 0.9189814814814815,
+        "accuracy": 0.9196510560146923,
         "recall": 0.8061224489795918,
         "precision": 0.33617021276595743
       },
       "persistence": {
-        "accuracy": 0.9828703703703704,
+        "accuracy": 0.9830119375573921,
         "recall": 0.8367346938775511,
         "precision": 0.7961165048543689
       },
       "beats_baseline": false
     },
     "2": {
-      "n": 2106,
+      "n": 2124,
       "model": {
-        "accuracy": 0.9169040835707503,
+        "accuracy": 0.917608286252354,
         "recall": 0.7526881720430108,
         "precision": 0.3153153153153153
       },
       "persistence": {
-        "accuracy": 0.9686609686609686,
+        "accuracy": 0.9689265536723164,
         "recall": 0.6989247311827957,
         "precision": 0.6310679611650486
       },
       "beats_baseline": true
     },
     "3": {
-      "n": 2034,
+      "n": 2052,
       "model": {
-        "accuracy": 0.9149459193706981,
+        "accuracy": 0.915692007797271,
         "recall": 0.625,
         "precision": 0.28205128205128205
       },
       "persistence": {
-        "accuracy": 0.9601769911504425,
+        "accuracy": 0.9605263157894737,
         "recall": 0.625,
         "precision": 0.5339805825242718
       },
